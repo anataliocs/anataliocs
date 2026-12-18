@@ -117,6 +117,7 @@
 - [ThirdWork](https://www.thirdwork.xyz/roles-freelancers/chris-anatalio)
 - [HackerRank](https://www.hackerrank.com/profile/anataliocs)
 - [Algora](https://algora.io/profile/anataliocs)
+- [Vamo](https://vamotalent.com/u/anataliocs?s=resume)
 - [Telegram](https://t.me/anataliocs)
 
 **Book a 15-minute Session Free!**
